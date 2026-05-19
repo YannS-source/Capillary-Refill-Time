@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Datasets and training run artifacts (kept local)
+YOLO_Fine_Tune/data/
+YOLO_Fine_Tune/runs/
+*.MOV
+*.mov
+*.mp4
+!crt_out/*.mp4
+
+# Stray weights (only ship best.pt under YOLO_Fine_Tune/weights/)
+yolo11n.pt
+yolo11n-seg.pt
+*.pt
+!YOLO_Fine_Tune/weights/best.pt

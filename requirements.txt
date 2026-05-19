@@ -1,0 +1,9 @@
+ultralytics>=8.3
+opencv-python>=4.8
+numpy>=1.24
+matplotlib>=3.7
+pandas>=2.0
+
+# Only needed if you (re-)download the public dataset
+kaggle>=1.6
+tqdm>=4.65
